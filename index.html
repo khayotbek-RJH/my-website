@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRESH HOSIL — Tabiatdan sizga</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">FRESH<span>HOSIL.</span></a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#team">Jamoa</a>
+        <a href="#values">Qadriyatlar</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+        <span class="tag">NATURAL LIFESTYLE · FRESH QUALITY</span>
+        <h1>Tabiatning eng yaxshi ne'mati.</h1>
+        <p>
+            Biz sifat, ishonch va yangicha fikrlashni birlashtirib,
+            kelajak uchun yangi imkoniyatlar yaratamiz.
+        </p>
+        <a href="#about" class="main-btn">Bizni kashf eting ↗</a>
+    </div>
+
+    <div class="hero-number">01 / FRESH HOSIL</div>
+</section>
+
+<section class="intro section" id="about">
+    <div class="intro-label reveal">
+        <span>01 — BIZ HAQIMIZDA</span>
+        <div class="line"></div>
+    </div>
+
+    <div class="intro-content reveal">
+        <h2>Biz oddiy jamoa emas, <em>katta maqsad sari</em> harakat qilayotgan insonlarmiz.</h2>
+        <p>
+            Fresh Hosil — sifat, mas'uliyat va hamkorlik tamoyillariga
+            asoslangan loyiha. Biz har bir ishimizda yangilik yaratishga
+            va ishonchni mustahkamlashga intilamiz.
+        </p>
+    </div>
+</section>
+
+<section class="features section">
+    <div class="feature feature-dark reveal">
+        <span>01</span>
+        <div class="feature-icon">✳</div>
+        <h3>Tabiiylik</h3>
+        <p>Tabiatga hurmat va sifatga e'tibor.</p>
+    </div>
+
+    <div class="feature feature-gold reveal">
+        <span>02</span>
+        <div class="feature-icon">◈</div>
+        <h3>Ishonch</h3>
+        <p>Har bir hamkorlikda halollik va ishonch.</p>
+    </div>
+
+    <div class="feature feature-light reveal">
+        <span>03</span>
+        <div class="feature-icon">↗</div>
+        <h3>Rivojlanish</h3>
+        <p>Doimiy izlanish va yangi imkoniyatlar.</p>
+    </div>
+</section>
+
+<section class="team section" id="team">
+    <div class="section-top reveal">
+        <div>
+            <span class="tag dark-tag">02 — OUR PEOPLE</span>
+            <h2>Bizning <em>jamoamiz.</em></h2>
+        </div>
+        <p>Har bir muvaffaqiyat ortida kuchli jamoa va umumiy maqsad bor.</p>
+    </div>
+
+    <div class="team-tools reveal">
+        <input id="teamSearch" type="search" placeholder="Jamoa a'zosini qidiring...">
+        <select id="teamFilter">
+            <option value="all">Barcha a'zolar</option>
+            <option value="founder">Asoschilar</option>
+            <option value="assistant">Bosh yordamchilar</option>
+            <option value="worker">Ishchilar</option>
+        </select>
+    </div>
+
+    <div class="team-grid" id="teamGrid">
+
+        <article class="member reveal" data-category="founder">
+            <div class="member-photo photo-one">JM</div>
+            <div class="member-info">
+                <span>ASOSCHI</span>
+                <h3>Jahongir Mansurov</h3>
+                <p>Asoschi va rahbar</p>
+            </div>
+        </article>
+
+        <article class="member reveal" data-category="assistant">
+            <div class="member-photo photo-two">AK</div>
+            <div class="member-info">
+                <span>BOSH YORDAMCHI</span>
+                <h3>Aziz Karimov</h3>
+                <p>Jamoa koordinatori</p>
+            </div>
+        </article>
+
+        <article class="member reveal" data-category="assistant">
+            <div class="member-photo photo-three">SM</div>
+            <div class="member-info">
+                <span>BOSH YORDAMCHI</span>
+                <h3>Sardor Mirzayev</h3>
+                <p>Operatsiyalar bo‘yicha yordamchi</p>
+            </div>
+        </article>
+
+        <article class="member reveal" data-category="worker">
+            <div class="member-photo photo-four">IB</div>
+            <div class="member-info">
+                <span>ISHCHI</span>
+                <h3>Islom Bekov</h3>
+                <p>Jamoa a'zosi</p>
+            </div>
+        </article>
+
+        <article class="member reveal" data-category="worker">
+            <div class="member-photo photo-five">OT</div>
+            <div class="member-info">
+                <span>ISHCHI</span>
+                <h3>Oybek To‘rayev</h3>
+                <p>Jamoa a'zosi</p>
+            </div>
+        </article>
+
+        <article class="member reveal" data-category="worker">
+            <div class="member-photo photo-six">FN</div>
+            <div class="member-info">
+                <span>ISHCHI</span>
+                <h3>Farrux Nabiyev</h3>
+                <p>Jamoa a'zosi</p>
+            </div>
+        </article>
+
+    </div>
+    <p class="no-results" id="noResults">Hech kim topilmadi.</p>
+</section>
+
+<section class="manifesto section" id="values">
+    <div class="manifesto-content reveal">
+        <span class="tag">03 — OUR PHILOSOPHY</span>
+        <h2>Yaxshi kelajak <em>bugungi qarorlardan</em> boshlanadi.</h2>
+        <p>
+            Biz halollik, sifat, mas'uliyat va jamoaviylikni
+            faoliyatimizning asosiy qadriyatlari deb bilamiz.
+        </p>
+    </div>
+
+    <div class="manifesto-list">
+        <div class="manifesto-item reveal"><span>01</span> Halollik <b>↗</b></div>
+        <div class="manifesto-item reveal"><span>02</span> Mas'uliyat <b>↗</b></div>
+        <div class="manifesto-item reveal"><span>03</span> Hamkorlik <b>↗</b></div>
+        <div class="manifesto-item reveal"><span>04</span> Rivojlanish <b>↗</b></div>
+    </div>
+</section>
+
+
+<section class="contact section" id="contact">
+    <div class="contact-inner reveal">
+        <span class="tag">04 — GET IN TOUCH</span>
+
+        <h2>Men bilan <em>bog‘laning.</em></h2>
+
+        <div class="contact-details">
+            <div class="contact-item">
+                <span>ISM-FAMILIYA</span>
+                <h3>Jahongir Mansuro</h3>
+            </div>
+
+            <div class="contact-item">
+                <span>EMAIL</span>
+                <a href="mailto:mansurovjohongir757@gmail.com">
+                    mansurovjohongir757@gmail.com
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <span>MANZIL</span>
+                <h3>Asaka, Andijon</h3>
+            </div>
+
+            <div class="contact-item">
+                <span>TELEFON</span>
+                <a href="tel:+998993025950">
+                    +998 99 302 59 50
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">FRESH<span>HOSIL.</span></a>
+    <p>© 2026 Fresh Hosil. Barcha huquqlar himoyalangan.</p>
+    <a href="#home">Yuqoriga ↑</a>
+</footer>
+
+<script src="./index.js"></script>
+</body>
+</html>
